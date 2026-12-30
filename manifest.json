@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "channel": "stable",
+  "version": "1.0.3",
+  "minSupportedVersion": "1.0.1",
+  "releaseDateUtc": "2026-12-29T14:13:04Z",
+  "releaseNotes": {
+    "ar": "Tebyan Nursery Management Production Update - Version 1.0.3",
+    "en": "Production update for Tebyan Nursery Management - Version 1.0.3"
+  },
+  "installer": {
+    "fileName": "TebyanNurserySetup-1.0.3-win-x64.exe",
+    "url": "https://github.com/tebyan-eg/tebyan-releases/releases/download/v1.0.3/TebyanNurserySetup-1.0.3-win-x64.exe",
+    "sha256": "cdb075021a74e62ed4287229c09d3cb832e63103b3b5f2b293b0014e46e27148",
+    "sizeBytes": 88593171
+  },
+  "publisher": {
+    "name": "Tebyan",
+    "product": "Tebyan Nursery Management"
+  },
+  "signature": {
+    "algorithm": "ECDSA-P256-SHA256",
+    "keyId": "TEBYAN-UPDATE-KEY-01",
+    "publicKeyThumbprint": "52a3ddd2fc5be65d3c0b4687e4233ef49d0db5993425b2ffec13658ef097f173",
+    "signedAtUtc": "2026-12-30T06:31:08Z",
+    "manifestCanonicalization": "JCS-RFC8785",
+    "valueBase64": "MEQCIDwMGFj5p4UQ+4WE6IVGRnxEbIkTVKFtJ3Pn6D6MqnkiAiAvKzN3IdA/ZAYWJcLjhLexA58uY6eWc8CrPKckVPLcdA=="
+  }
+}
